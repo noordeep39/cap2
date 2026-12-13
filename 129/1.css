@@ -1,0 +1,15 @@
+p{
+    color:darkgreen
+}
+.abc{
+   background-color: lightyellow
+}
+#qwe{
+    background-color: darkblue;
+}
+*{
+    color:grey
+}
+h1,p{
+     color:brown;
+}

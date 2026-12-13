@@ -1,0 +1,36 @@
+h1{
+    font-family:Arial;
+    font-size:30px;
+    color:darkblue;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+h2{
+    font-size:20px;
+    font-style:italic;
+    letter-spacing:2px;
+}
+#first{
+    font-family:georgia;
+    font-size:16px;
+    line-height:1.8;
+    text-align:justify;
+}
+#second{
+    text-decoration:underline;
+}
+.employee-profile{
+    border:2px solid black;
+    margin:20px;
+    padding:25px;
+}
+.employee-details{
+    border:1px dashed gray;
+    margin:20px;
+    padding:25px;
+}
+h3{
+    text-align:center;
+    text-transform:capitalize;
+    color:darkgreen;
+}
